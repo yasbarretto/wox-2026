@@ -121,7 +121,6 @@
     color: var(--white);
 }
 .pp-hero-a .container { position: relative; z-index: 2; }
-.pp-hero-a .eyebrow { color: var(--cyan); }
 .pp-hero-a h1 { color: var(--white); font-size: clamp(2.25rem, 5vw, 3.75rem); margin-bottom: 0.75rem; }
 .pp-hero-a .pp-updated { color: rgba(255, 255, 255, 0.8); font-weight: 500; margin-bottom: 1.5rem; }
 .pp-hero-a .pp-intro { max-width: 620px; font-size: 1.0625rem; line-height: 1.6; opacity: 0.9; margin-bottom: 2rem; }
